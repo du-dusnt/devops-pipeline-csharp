@@ -19,7 +19,7 @@ dotnet run --project src/ParImpar
 - [X] Workflow no GitHub Actions (build + testes)
 - [X] Publicação da imagem no GitHub Container Registry
 - [X] Deploy em VM Linux
-- [ ] Monitoramento com Prometheus e Grafana
+- [X] Monitoramento com Prometheus e Grafana
 
 ## Ambiente
 Desenvolvido em uma VM Ubuntu 26.04 LTS (VirtualBox).
