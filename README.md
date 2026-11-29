@@ -17,9 +17,14 @@ dotnet run --project src/ParImpar
 - [X] Testes com xUnit
 - [X] Dockerfile
 - [X] Workflow no GitHub Actions (build + testes)
-- [ ] Publicação da imagem no GitHub Container Registry
-- [ ] Deploy em VM Linux
+- [X] Publicação da imagem no GitHub Container Registry
+- [X] Deploy em VM Linux
 - [ ] Monitoramento com Prometheus e Grafana
 
 ## Ambiente
 Desenvolvido em uma VM Ubuntu 26.04 LTS (VirtualBox).
+
+## Rodar a imagem publicada
+```
+docker run -it --rm ghcr.io/du-dusnt/devops-pipeline-csharp:latest
+```
