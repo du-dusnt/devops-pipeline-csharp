@@ -1,9 +1,10 @@
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 COPY . .
-RUN dotnet publish src/ParImpar -c Release -o /out
+RUN dotnet publish src/ParImpar.Api -c Release -o /out
 
-FROM mcr.microsoft.com/dotnet/runtime:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /app
 COPY --from=build /out .
-ENTRYPOINT ["dotnet", "ParImpar.dll"]
+EXPOSE 8080
+ENTRYPOINT ["dotnet", "ParImpar.Api.dll"]
