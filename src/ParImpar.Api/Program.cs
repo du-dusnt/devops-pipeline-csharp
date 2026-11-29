@@ -1,0 +1,1 @@
+var app = WebApplication.CreateBuilder(args).Build(); app.MapGet("/health", () => Results.Ok(new { status = "healthy" })); app.MapGet("/par/{numero:int}", (int numero) => Results.Ok(new { numero, par = Operacoes.EhPar(numero) })); app.Run();

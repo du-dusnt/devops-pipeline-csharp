@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/ParImpar.Api/ParImpar.Api.csproj" />
     <Project Path="src/ParImpar/ParImpar.csproj" />
   </Folder>
   <Folder Name="/tests/">
