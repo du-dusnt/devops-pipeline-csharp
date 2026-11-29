@@ -1,0 +1,1 @@
+public class OperacoesTests { [Theory] [InlineData(0)] [InlineData(2)] [InlineData(10)] public void EhPar_RetornaTrue_ParaPares(int n) { Assert.True(Operacoes.EhPar(n)); } [Theory] [InlineData(1)] [InlineData(3)] [InlineData(7)] public void EhPar_RetornaFalse_ParaImpares(int n) { Assert.False(Operacoes.EhPar(n)); } }
