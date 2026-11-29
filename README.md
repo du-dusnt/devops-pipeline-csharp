@@ -27,4 +27,21 @@ Desenvolvido em uma VM Ubuntu 26.04 LTS (VirtualBox).
 ## Rodar a imagem publicada
 ```
 docker run -it --rm ghcr.io/du-dusnt/devops-pipeline-csharp:latest
+
+## Monitoramento
+A API expõe métricas em `/metrics`. O Prometheus coleta e o Grafana exibe.
+
+```
+docker compose up -d
+```
+- API: http://localhost:8080
+- Prometheus: http://localhost:9090
+- Grafana: http://localhost:3000 (usuário e senha: `admin`)
+
+![Painel do Grafana](docs/grafana.png)
+
+## Rodar a imagem publicada
+```
+docker run --rm -p 8080:8080 ghcr.io/du-dusnt/devops-pipeline-csharp:latest
+```
 ```
